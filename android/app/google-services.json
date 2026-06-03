@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "910060697351",
+    "project_id": "apple-net-df0e7",
+    "storage_bucket": "apple-net-df0e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910060697351:android:177b0075a87ca0cb5ab7a2",
+        "android_client_info": {
+          "package_name": "com.apple.net"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "910060697351-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAhuybF3tz1oh6j9HtNfhyo52tAX_t-_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "910060697351-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

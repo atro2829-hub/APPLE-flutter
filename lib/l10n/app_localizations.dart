@@ -759,6 +759,7 @@ class AppLocalizations {
     'emailAlreadyInUse': 'البريد الإلكتروني مستخدم بالفعل',
     'weakPassword': 'كلمة المرور ضعيفة',
     'tooManyRequests': 'طلبات كثيرة، حاول لاحقاً',
+    'contact': 'تواصل',
   };
 
   // ============================================================
@@ -1496,6 +1497,7 @@ class AppLocalizations {
     'emailAlreadyInUse': 'Email already in use',
     'weakPassword': 'Password is too weak',
     'tooManyRequests': 'Too many requests, try again later',
+    'contact': 'Contact',
   };
 }
 

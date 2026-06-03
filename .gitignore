@@ -62,8 +62,8 @@ android/build/
 *.keystore
 key.properties
 
-# google-services.json (sensitive - contains API keys)
-google-services.json
+# google-services.json is required for build - included in repo
+# google-services.json
 
 # Flutter build
 build/

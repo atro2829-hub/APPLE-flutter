@@ -16,6 +16,22 @@ import '../../data/models/app_models.dart';
 import '../../data/providers/app_providers.dart';
 import '../../l10n/app_localizations.dart';
 
+/// Parses a hex color string and returns a [Color], or [fallback] if invalid.
+Color _parseColor(String? hexString, Color fallback) {
+  if (hexString == null || hexString.isEmpty) return fallback;
+  try {
+    final hex = hexString.replaceFirst('#', '');
+    if (hex.length == 6) {
+      return Color(int.parse('FF$hex', radix: 16));
+    } else if (hex.length == 8) {
+      return Color(int.parse(hex, radix: 16));
+    }
+    return fallback;
+  } catch (_) {
+    return fallback;
+  }
+}
+
 // ═══════════════════════════════════════════════════════════════
 // MANAGER PANEL — ConsumerStatefulWidget
 // ═══════════════════════════════════════════════════════════════
