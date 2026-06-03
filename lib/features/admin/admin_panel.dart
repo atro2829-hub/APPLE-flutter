@@ -3387,15 +3387,3 @@ class _BanksManagementState extends ConsumerState<_BanksManagement> {
   }
 }
 
-// ═══════════════════════════════════════════════════════════════
-// UTILITY — Parse color from hex string
-// ═══════════════════════════════════════════════════════════════
-
-Color _parseColor(String hex, Color fallback) {
-  try {
-    final hexValue = hex.replaceAll('#', '');
-    return Color(int.parse('FF$hexValue', radix: 16));
-  } catch (_) {
-    return fallback;
-  }
-}

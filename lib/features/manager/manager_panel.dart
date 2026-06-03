@@ -2323,19 +2323,6 @@ class _SaleLocationsTabState extends ConsumerState<_SaleLocationsTab> {
   }
 }
 
-// ═══════════════════════════════════════════════════════════════
-// HELPER FUNCTIONS
-// ═══════════════════════════════════════════════════════════════
-
-Color _parseColor(String? hex, Color fallback) {
-  if (hex == null || hex.isEmpty) return fallback;
-  try {
-    final hexStr = hex.replaceFirst('#', '');
-    return Color(int.parse('FF$hexStr', radix: 16));
-  } catch (_) {
-    return fallback;
-  }
-}
 
 String _formatDate(DateTime date) {
   return '${date.year}-${date.month.toString().padLeft(2, '0')}-${date.day.toString().padLeft(2, '0')}';
